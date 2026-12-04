@@ -499,6 +499,7 @@ function  PopBreadcrumb() {
     fi
     InChildProcess=""
 }
+InChildProcess="unknown"
 
 function  SetBreadcrumb() {
     local  breadcrumb="$1"  #// e.g. " >> First"
