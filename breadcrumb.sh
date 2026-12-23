@@ -704,7 +704,8 @@ function  OnEachBreadcrumb() {
     #// You can edit this function.
     if ! [[ -v EACH_BREADCRUMB ]]; then  EACH_BREADCRUMB=""  ;fi  #// Set default values. "! -v" means that variable is not defined.
     if [ "${EACH_BREADCRUMB}" != "" ]; then
-        ${EACH_BREADCRUMB}  #// e.g. Echo script file path to watch a file contents. EACH_BREADCRUMB="__FullPathOf__/_watch.sh"  __Command__ __Parameters__
+
+        ${EACH_BREADCRUMB}  >&2  ||  true  #// e.g. Echo script file path to watch a file contents. EACH_BREADCRUMB="bash  __FullPathOf__/_watch.sh"  __Command__ __Parameters__
     fi
 }
 
